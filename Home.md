@@ -1,9 +1,9 @@
-#Angular1x Gulp
+# Angular1x Gulp
 
-####Installing Project
+#### Installing Project
 * npm install
 
-####Running Project
+#### Running Project
 * npm start
 * open [http://localhost:3000](http://localhost:3000) in browser
 
