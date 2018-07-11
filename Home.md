@@ -5,5 +5,5 @@
 
 ####Running Project
 * npm start
-* open (http://localhost:3000)[http://localhost:3000] in browser
+* open [http://localhost:3000](http://localhost:3000) in browser
 
